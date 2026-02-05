@@ -1,0 +1,13 @@
+# Local Database
+memory/database/
+vesper_memory/
+
+# Credentials
+.env
+config/settings.py
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.DS_Store
